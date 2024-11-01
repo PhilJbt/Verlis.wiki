@@ -1,0 +1,3 @@
+| Länk																															| Tema											| Antal 	| Indikationer				  			| Källor		|
+| ----------------------------------------------------------------- | ------------------------- | --------- | ------------------- | --------- |
+| [:link:](https://philjbt.github.io/Verlis/?deck=sv-SE_verb_inf) 	|	Infinitiv verb		| 471				| 					 					| [&ulcorner;Wiktionary&lrcorner;](https://en.wiktionary.org/wiki/Appendix:Swedish_verbs) |
