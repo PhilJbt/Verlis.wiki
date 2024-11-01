@@ -1,0 +1,3 @@
+| Σύνδεσμος																															| Θέμα											| Αριθμός 	| Ενδείξεις				  			| Πηγές		|
+| ----------------------------------------------------------------- | ------------------------- | --------- | ------------------- | --------- |
+| [:link:](https://philjbt.github.io/Verlis/?deck=el-GR_verb_inf) 	|	Αόριστα ρήματα		| 163				| 					 					| [&ulcorner;Travel with Languages&lrcorner;](https://travelwithlanguages.com/blog/most-common-modern-greek-words.html) |
