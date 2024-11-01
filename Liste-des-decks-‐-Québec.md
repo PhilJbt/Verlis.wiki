@@ -1,1 +1,3 @@
-.placeholder
+| Lien																															| Sujet											| Nombre d'entrées 	| Indices							| Sources		|
+| ----------------------------------------------------------------- | ------------------------- | ----------------- | ------------------- | --------- |
+| [:link:](https://philjbt.github.io/Verlis/?deck=fr-CA_verb_inf) 	|	Verbes à l'infinitif en français du Québec		| 5 602							| 						 				| [&ulcorner;UsherBrooke&lrcorner;](https://usito.usherbrooke.ca) |
