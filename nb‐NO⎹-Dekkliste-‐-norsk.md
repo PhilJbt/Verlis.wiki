@@ -1,0 +1,3 @@
+| Link																															| Tema											| Tall 	| Indikasjoner				  			| Kilder		|
+| ----------------------------------------------------------------- | ------------------------- | --------- | ------------------- | --------- |
+| [:link:](https://philjbt.github.io/Verlis/?deck=nb-NO_verb_inf) 	|	Verbs in the infinitive		| 157				| 										| [&ulcorner;Lukas&lrcorner;](https://github.com/YesUseY/Norwegian-language-verbs-training-program) |
