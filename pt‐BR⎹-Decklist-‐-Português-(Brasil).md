@@ -1,0 +1,3 @@
+| Link																															| Tema											| Número 	| Indicações				  			| Fontes		|
+| ----------------------------------------------------------------- | ------------------------- | --------- | ------------------- | --------- |
+| [:link:](https://philjbt.github.io/Verlis/?deck=pt-BR_verb_inf) 	|	Verbos infinitivos		| 5,001			| 						 				| [&ulcorner;Edmundo Biglia&lrcorner;](https://github.com/edmundobiglia/ptbr-top-verbs) |
