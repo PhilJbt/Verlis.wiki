@@ -1,4 +1,4 @@
-| Lien																																			| Sujet														| Nombre d'entrées 	| Indices				  			| Sources		|
+| Lien																																			| Thème														| Nombre d'entrées 	| Indices				  			| Sources		|
 | ------------------------------------------------------------------------- | ------------------------------- | --------- | ------------------- | --------- |
 | [:link:](https://philjbt.github.io/Verlis/?deck=fr-FR_verb-inf)						|	Verbs in the infinitive					| 12 164		| 										| [&ulcorner;UMontreal&lrcorner;](http://rali.iro.umontreal.ca) |
 | [:link:](https://philjbt.github.io/Verlis/?deck=fr-FR_auto-mechanics)			|	Lexique de mécanique automobile | 276				| 										| [&ulcorner;Groupe Dmd&lrcorner;](https://www.groupe-dmd.fr/lexique-de-lautomobile)&emsp;[&ulcorner;Cap Car&lrcorner;](https://www.capcar.fr/lexique-auto) |
