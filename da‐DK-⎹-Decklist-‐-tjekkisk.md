@@ -1,0 +1,3 @@
+| Forbindelse																															| Tema											| Antal 	| Indikationer				  			| Kilder		|
+| ----------------------------------------------------------------- | ------------------------- | --------- | ------------------- | --------- |
+| [:link:](https://philjbt.github.io/Verlis/?deck=da-DK_verb_inf) 	|	Infinitiv verber		| 514				| 					 					| [&ulcorner;Jan Simon&lrcorner;](https://github.com/janhsimon/DanishVerbs) |
