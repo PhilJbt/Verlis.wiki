@@ -1,5 +1,5 @@
 | Link																																| Topic											| Language			| Entries 	| Clues				  			| Sources		|
 | ------------------------------------------------------------------- | --------------------------|			:---:			| --------- | ------------------- | --------- |
-| [:link:](https://philjbt.github.io/Verlis/?deck=stars_hollywood)		| Hollwood actors						| &varnothing;	| 300				| Pictures of stars 	| [&ulcorner;Walk of Fame&lrcorner;](https://walkoffame.com/browse-stars/)&emsp;[&ulcorner;Tmdb&lrcorner;](https://www.themoviedb.org/) |
-| [:link:](https://philjbt.github.io/Verlis/?deck=video_games)				| Videos games							| en						| 474				| 									 	| [&ulcorner;Pwn Rank&lrcorner;](https://www.pwnrank.com/top-500) |
-| [:link:](https://philjbt.github.io/Verlis/?deck=knitting_en)				| Knitting									| en						| 474				| 									 	| [&ulcorner;Wiktionary&lrcorner;](https://en.wiktionary.org/wiki/Category:en:Knitting) |
+| [:link:](https://philjbt.github.io/Verlis/?deck=xx_stars-hollywood)		| Hollwood actors						| &varnothing;	| 300				| Pictures of stars 	| [&ulcorner;Walk of Fame&lrcorner;](https://walkoffame.com/browse-stars/)&emsp;[&ulcorner;Tmdb&lrcorner;](https://www.themoviedb.org/) |
+| [:link:](https://philjbt.github.io/Verlis/?deck=xx_video-games)				| Videos games							| en						| 474				| 									 	| [&ulcorner;Pwn Rank&lrcorner;](https://www.pwnrank.com/top-500) |
+| [:link:](https://philjbt.github.io/Verlis/?deck=xx_knitting)				| Knitting									| en						| 474				| 									 	| [&ulcorner;Wiktionary&lrcorner;](https://en.wiktionary.org/wiki/Category:en:Knitting) |
