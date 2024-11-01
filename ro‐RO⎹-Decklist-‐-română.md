@@ -1,0 +1,3 @@
+| Legătură																															| Temă											| Număr 	| Indicatii				  			| Surse		|
+| ----------------------------------------------------------------- | ------------------------- | --------- | ------------------- | --------- |
+| [:link:](https://philjbt.github.io/Verlis/?deck=ro-RO_verb_inf) 	|	Verbe la infinitiv		| 586				| 					 					| [&ulcorner;Travel with Languages&lrcorner;](https://travelwithlanguages.com/blog/most-common-romanian-words.html)&emsp;[&ulcorner;Zeolan&lrcorner;](https://github.com/zeolan/digital-ocean-app) |
