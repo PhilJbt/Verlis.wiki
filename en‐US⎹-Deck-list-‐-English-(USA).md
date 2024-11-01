@@ -1,0 +1,3 @@
+| Link																															| Topic											| Entries 	| Clues				  			| Sources		|
+| ----------------------------------------------------------------- | ------------------------- | --------- | ------------------- | --------- |
+| [:link:](https://philjbt.github.io/Verlis/?deck=en-US_verb_inf) 	|	Verbs in the infinitive		| 1,011			| 						 				| [&ulcorner;Drulac&lrcorner;](https://github.com/Drulac/English-Verbs-Conjugates) |
