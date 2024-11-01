@@ -1,0 +1,3 @@
+| Link																															| Tema											| Número 	| Indicações				  			| Fontes		|
+| ----------------------------------------------------------------- | ------------------------- | --------- | ------------------- | --------- |
+| [:link:](https://philjbt.github.io/Verlis/?deck=pt-PT_verb_inf) 	|	Verbos infinitivos		| 1,018			| 						 				| [&ulcorner;Troyciv&lrcorner;](https://github.com/Troyciv/PT_ConjugationTrainer_Anki) |
