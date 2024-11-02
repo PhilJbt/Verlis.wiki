@@ -1,6 +1,7 @@
-## Click on a flag to display the list of corresponding decks:
-
+# Universal
 <a href="https://github.com/PhilJbt/Verlis/wiki/Universal%E2%8E%B9-Decks-list"><img src="https://github.com/user-attachments/assets/6a435d58-61e3-4bec-870c-a9159136650c" width="48px" alt="Universal" /></a>
+
+# Language list
 <a href="https://github.com/PhilJbt/Verlis/wiki/cs%E2%80%90CZ%E2%8E%B9-Decklist-%E2%80%90-%C4%8Desky"><img src="https://github.com/user-attachments/assets/bce46e8f-7ffd-4b21-9dee-3b72974f5fc3" width="48px" alt="Czech" /></a>
 <a href="https://github.com/PhilJbt/Verlis/wiki/da%E2%80%90DK%E2%8E%B9-Decklist-%E2%80%90-dansk"><img src="https://github.com/user-attachments/assets/c399c03b-33de-422c-9ba4-42d275954b03" width="48px" alt="Danish" /></a>
 <a href="https://github.com/PhilJbt/Verlis/wiki/de%E2%80%90DE%E2%8E%B9-Deckliste-%E2%80%90-Deutsch"><img src="https://github.com/user-attachments/assets/27d8484b-32bd-4c56-b837-4dc95da4dc1c" width="48px" alt="German" /></a>
@@ -22,3 +23,8 @@
 <a href="https://github.com/PhilJbt/Verlis/wiki/th%E2%80%90TH%E2%8E%B9-%E0%B8%A3%E0%B8%B2%E0%B8%A2%E0%B8%81%E0%B8%B2%E0%B8%A3%E0%B9%80%E0%B8%94%E0%B9%87%E0%B8%84%E2%80%90%E0%B9%84%E0%B8%97%E0%B8%A2"><img src="https://github.com/user-attachments/assets/5d654ff0-a7ce-4ab9-a7d3-960ec4f819a9" width="48px" alt="Thai" /></a>
 <a href="https://github.com/PhilJbt/Verlis/wiki/uk%E2%80%90UA%E2%8E%B9-%D0%94%D0%B5%D0%BA%D0%BB%D0%B8%D1%81%D1%82-%E2%80%90-%D1%83%D0%BA%D1%80"><img src="https://github.com/user-attachments/assets/2fcade46-1f11-49ab-9afe-a410b6c609e6" width="48px" alt="Ukrainian" /></a>
 <a href="https://github.com/PhilJbt/Verlis/wiki/vi%E2%80%90VN%E2%8E%B9-Decklist-%E2%80%90-Ti%E1%BA%BFng-Vi%E1%BB%87t"><img src="https://github.com/user-attachments/assets/6146de36-84a7-4ee6-90bf-4f3dc2c0ba55" width="48px" alt="Vietnamese" /></a>
+
+<br/>
+
+> [!NOTE]
+> Click on a flag to display the list of corresponding decks:
