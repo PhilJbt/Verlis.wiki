@@ -1,5 +1,5 @@
 | Lien																																			| Thème														| Nombre d'entrées 	| Indices				  			| Sources		|
 | ------------------------------------------------------------------------- | ------------------------------- | --------- | ------------------- | --------- |
-| [:link:](https://philjbt.github.io/Verlis/?deck=fr-FR_verb-inf)						|	Verbs in the infinitive					| 12 164		| 										| [&ulcorner;UMontreal&lrcorner;](http://rali.iro.umontreal.ca) |
+| [:link:](https://philjbt.github.io/Verlis/?deck=fr-FR_verb-inf)						|	Verbes à l'infinitif en français de France					| 12 164		| 										| [&ulcorner;UMontreal&lrcorner;](http://rali.iro.umontreal.ca) |
 | [:link:](https://philjbt.github.io/Verlis/?deck=fr-FR_auto-mechanics)			|	Lexique de mécanique automobile | 276				| 										| [&ulcorner;Groupe Dmd&lrcorner;](https://www.groupe-dmd.fr/lexique-de-lautomobile)&emsp;[&ulcorner;Cap Car&lrcorner;](https://www.capcar.fr/lexique-auto) |
 | [:link:](https://philjbt.github.io/Verlis/?deck=fr-FR_movies)							|	Titres de films									| 1 876			| 										| [&ulcorner;The Numbers&lrcorner;](https://www.the-numbers.com/box-office-star-records/worldwide/lifetime-acting/top-grossing-leading-stars) |
