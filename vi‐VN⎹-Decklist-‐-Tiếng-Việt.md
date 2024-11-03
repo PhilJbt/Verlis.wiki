@@ -1,3 +1,3 @@
 | liên kết																															| chủ đề											| Con số 	| chỉ định				  			| Nguồn		|
 | ----------------------------------------------------------------- | ------------------------- | --------- | ------------------- | --------- |
-| [:link:](https://philjbt.github.io/Verlis/?deck=vi-VN_verb_inf) 	|	Động từ nguyên thể		| 374				| 					 					| [&ulcorner;MyLittle Word Land&lrcorner;](https://mylittlewordland.com/course/452073/vietnamese-verb-list) |
+| [:link:](https://philjbt.github.io/Verlis/?deck=vi-VN_verb_inf) 	|	Động từ nguyên thể		| 344				| 					 					| [&ulcorner;MyLittle Word Land&lrcorner;](https://mylittlewordland.com/course/452073/vietnamese-verb-list) |
