@@ -1,3 +1,3 @@
 | Связь																															| Тема											| Число 	| Показания				  			| Источники		|
 | ----------------------------------------------------------------- | ------------------------- | --------- | ------------------- | --------- |
-| [:link:](https://philjbt.github.io/Verlis/?deck=ru-RU_verb_inf) 	|	Инфинитивные глаголы		| 14,866		| 										| [&ulcorner;Badestrand&lrcorner;](https://github.com/Badestrand/russian-dictionary) |
+| [:link:](https://philjbt.github.io/Verlis/?deck=ru-RU_verb_inf) 	|	Инфинитивные глаголы		| 14,715		| 										| [&ulcorner;Badestrand&lrcorner;](https://github.com/Badestrand/russian-dictionary) |
