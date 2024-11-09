@@ -1,3 +1,3 @@
-| Enlace																															| Tema											| Cuenta 	| Indicaciones				  			| Fuentes		|
-| ----------------------------------------------------------------- | ------------------------- | --------- | ------------------- | --------- |
-| [:link:](https://philjbt.github.io/Verlis/?deck=es-ES_verb_inf) 	|	Verbos infinitivos		| 1,011			| 						 				| [&ulcorner;Drulac&lrcorner;](https://github.com/Drulac/English-Verbs-Conjugates) |
+| Enlace																														| Tema											| Cuenta 		| Indicaciones				|
+| ----------------------------------------------------------------- | ------------------------- | --------- | ------------------- |
+| [:link:](https://philjbt.github.io/Verlis/?deck=es-ES_verb_inf) 	|	Verbos infinitivos				| 1,011			| 						 				|
