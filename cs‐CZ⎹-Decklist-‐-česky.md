@@ -1,3 +1,3 @@
-| Odkaz																															| Téma											| Číslo 	| Indikace				  			| Zdroje		|
-| ----------------------------------------------------------------- | ------------------------- | --------- | ------------------- | --------- |
-| [:link:](https://philjbt.github.io/Verlis/?deck=cs-CZ_verb_inf) 	|	Slovesa v iinfinitivu		| 190				| 					 					| [&ulcorner;Travel with Languages&lrcorner;](https://travelwithlanguages.com/blog/most-common-czech-words.html) |
+| Odkaz																															| Téma											| Číslo 	| Indikace				  		|
+| ----------------------------------------------------------------- | ------------------------- | --------- | ------------------- |
+| [:link:](https://philjbt.github.io/Verlis/?deck=cs-CZ_verb_inf) 	|	Slovesa v iinfinitivu			| 190				| 					 					|
