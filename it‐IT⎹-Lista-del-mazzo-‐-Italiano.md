@@ -1,3 +1,3 @@
-| Collegamento																															| Tema											| Numero 	| Indicazioni				  			| Fonti		|
-| ----------------------------------------------------------------- | ------------------------- | --------- | ------------------- | --------- |
-| [:link:](https://philjbt.github.io/Verlis/?deck=it-IT_verb_inf) 	|	Verbi all'infinito		| 12,891		| 										| [&ulcorner;Roman Manasyan&lrcorner;](https://github.com/rmanasyan/italianverbsnext) |
+| Collegamento																											| Tema											| Numero 		| Indicazioni					|
+| ----------------------------------------------------------------- | ------------------------- | --------- | ------------------- |
+| [:link:](https://philjbt.github.io/Verlis/?deck=it-IT_verb_inf) 	|	Verbi all'infinito				| 12,891		| 										|
