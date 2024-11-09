@@ -1,3 +1,3 @@
-| Link																															| Thema											| Nummer 		| Hinweise						| Quellen		|
-| ----------------------------------------------------------------- | ------------------------- | --------- | ------------------- | --------- |
-| [:link:](https://philjbt.github.io/Verlis/?deck=de-DE_verb_inf) 	|	Infinitivverben	| 17,656		| 										| [&ulcorner;Michael Gerstenberg&lrcorner;](https://github.com/michael-gerstenberg/GermanVerbScraper) |
+| Link																															| Thema											| Nummer 		| Hinweise						|
+| ----------------------------------------------------------------- | ------------------------- | --------- | ------------------- |
+| [:link:](https://philjbt.github.io/Verlis/?deck=de-DE_verb_inf) 	|	Infinitivverben						| 17,656		| 										|
