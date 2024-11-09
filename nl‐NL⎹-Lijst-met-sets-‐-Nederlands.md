@@ -1,3 +1,3 @@
-| Link																															| Thema											| Nummer 	| Indicaties				  			| Bronnen		|
-| ----------------------------------------------------------------- | ------------------------- | --------- | ------------------- | --------- |
-| [:link:](https://philjbt.github.io/Verlis/?deck=nl-NL_verb_inf) 	|	Infinitieve werkwoorden		| 180				| 					 					| [&ulcorner;Dimitri Witkowski&lrcorner;](https://github.com/antelle/sterke-werkwoorden) |
+| Link																															| Thema											| Nummer 		| Indicaties					|
+| ----------------------------------------------------------------- | ------------------------- | --------- | ------------------- |
+| [:link:](https://philjbt.github.io/Verlis/?deck=nl-NL_verb_inf) 	|	Infinitieve werkwoorden		| 180				| 					 					|
