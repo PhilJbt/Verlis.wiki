@@ -1,3 +1,3 @@
-| Link																															| Téma											| Szám 	| Javallatok				  			| Források		|
-| ----------------------------------------------------------------- | ------------------------- | --------- | ------------------- | --------- |
-| [:link:](https://philjbt.github.io/Verlis/?deck=hu-HU_verb_inf) 	|	Infinitív igék		| 182				| 					 					| [&ulcorner;Travel with Languages&lrcorner;](https://travelwithlanguages.com/blog/most-common-hungarian-words.html) |
+| Link																															| Téma											| Szám 			| Javallatok					|
+| ----------------------------------------------------------------- | ------------------------- | --------- | ------------------- |
+| [:link:](https://philjbt.github.io/Verlis/?deck=hu-HU_verb_inf) 	|	Infinitív igék						| 182				| 					 					|
