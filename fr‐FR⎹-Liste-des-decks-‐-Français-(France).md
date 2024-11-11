@@ -1,5 +1,6 @@
 | Lien																																						| Thème																								| Nombre d'entrées 	| Indices			|
 | ------------------------------------------------------------------------------- | --------------------------------------------------- | ----------------- | ----------- |
+| [:link:](https://philjbt.github.io/Verlis/?deck=fr-FR_manganime)								|	Mangas et animes																		| 365								|							|
 | [:link:](https://philjbt.github.io/Verlis/?deck=fr-FR_animals)									|	Espèces d'animaux																		| 808								|							|
 | [:link:](https://philjbt.github.io/Verlis/?deck=fr-FR_fruits_vegetables)				|	Fruits et légumes																		| 250								|							|
 | [:link:](https://philjbt.github.io/Verlis/?deck=fr-FR_list_french_departments)	|	Départements français																| 109								|							|
