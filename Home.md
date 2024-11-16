@@ -26,5 +26,5 @@
 
 <br/>
 
-> [!NOTE]
+> [!IMPORTANT]
 > Click on a flag to display the list of corresponding decks:
